@@ -10,3 +10,9 @@ test-ledger
 /.idea/launch-fund-contract.iml
 /.idea/modules.xml
 /.idea/vcs.xml
+
+# AI prompts and internal documentation
+launch-fund-anchor-prompt.md
+*-prompt.md
+README-INTERNAL.md
+development-plan.md
