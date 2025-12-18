@@ -5,14 +5,8 @@ target
 node_modules
 test-ledger
 .yarn
-/.idea/.gitignore
-/.idea/copilot.data.migration.ask2agent.xml
-/.idea/launch-fund-contract.iml
-/.idea/modules.xml
-/.idea/vcs.xml
+/.idea/*
 
-# AI prompts and internal documentation
-launch-fund-anchor-prompt.md
-*-prompt.md
+# Internal documentation (not for public release)
 README-INTERNAL.md
 development-plan.md

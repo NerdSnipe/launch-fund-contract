@@ -7,15 +7,17 @@ skip-lint = false
 
 [programs.localnet]
 launch_fund_contract = "HV2Z2EnfACNbQtDLrFxDdxRPN4cNtrhbyYaLuSxcFPAx"
+market_maker_contract = "B9aFhh4WRw5SHJJNwZxPiF745fkSGuxcAHxwqdzrnbGs"
 
 [programs.devnet]
 launch_fund_contract = "HV2Z2EnfACNbQtDLrFxDdxRPN4cNtrhbyYaLuSxcFPAx"
+market_maker_contract = "B9aFhh4WRw5SHJJNwZxPiF745fkSGuxcAHxwqdzrnbGs"
 
 [registry]
 url = "https://api.apr.dev"
 
 [provider]
-cluster = "devnet"
+cluster = "localnet"
 wallet = "~/.config/solana/id.json"
 
 [scripts]
